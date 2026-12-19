@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "distribution": "Alpine",
+  "upstream": "https://github.com/alpinelinux/aports.git",
+  "ref": "3.25-stable",
+  "revision": "69dc1c05312f1ceb9859b3fbd2775adeb0a8f112"
+}
